@@ -1,11 +1,11 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark-mobile.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light.svg" alt="(주)구니스 · Goonies Corp. — 사람과 팀을 위한 실용적인 도구를 만듭니다. We build practical tools for people and teams.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark-mobile.svg?v=2">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light-mobile.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light.svg?v=2" alt="GOONIES — 2014년 설립 · Founded in 2014">
 </picture>
 
-2014년 설립 이후 12년간 축적한 제품화·교육·개발·운영 경험을 바탕으로 기업 AX 전환을 설계하고 제품과 교육 브랜드를 운영합니다.<br>Founded in 2014, we draw on 12 years of experience in productization, education, development, and operations to design enterprise AX transformation and operate our product and education brands.
+(주)구니스는 제품화·교육·개발·운영 경험을 바탕으로 기업의 AX 전환을 설계하고 제품과 교육 브랜드를 운영합니다.<br>GOONIES draws on experience in productization, education, development, and operations to design enterprise AX transitions and run its product and education brands.
 
 ## [<img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/icon-ax.svg" alt="" width="30" height="30" valign="middle"> GOONIES K-AX](https://ax.goonies.kr)
 
@@ -22,7 +22,8 @@ AI는 관찰하고 제안하며, 사람은 승인합니다.<br>AI observes and p
 
 하드웨어와 소프트웨어를 결합한 디지로그 완구·교구로 장벽 없는(Barrier-Free) STEAM 놀이와 배움을 만듭니다.<br>Combines hardware and software into digilog toys and learning tools for Barrier-Free STEAM play and learning.
 
-**Smart Palette · Genius Craft · VRTRAX · BrickCoaster**
+**선보인 제품 · Products introduced**  
+Smart Palette · Genius Craft · VRTRAX · BrickCoaster
 
 [edu.goonies.kr](https://edu.goonies.kr)
 
@@ -48,3 +49,5 @@ AI는 관찰하고 제안하며, 사람은 승인합니다.<br>AI observes and p
   <a href="mailto:sales@goonies.kr"><img alt="Email: sales@goonies.kr" src="https://img.shields.io/badge/Email-sales%40goonies.kr-c33236?style=flat-square"></a>
   <a href="https://alfred3x5.com"><img alt="Alfred 3×5: alfred3x5.com" src="https://img.shields.io/badge/Alfred%203%C3%975-alfred3x5.com-4d51a1?style=flat-square"></a>
 </p>
+
+© GOONIES
