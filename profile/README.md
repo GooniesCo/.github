@@ -1,8 +1,6 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark-mobile.svg?v=2">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light-mobile.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light.svg?v=2" alt="GOONIES — 2014년 설립 · Founded in 2014">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light.png" alt="GOONIES">
 </picture>
 
 (주)구니스는 제품화·교육·개발·운영 경험을 바탕으로 기업의 AX 전환을 설계하고 제품과 교육 브랜드를 운영합니다.<br>GOONIES draws on experience in productization, education, development, and operations to design enterprise AX transitions and run its product and education brands.
