@@ -1,47 +1,50 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark-mobile.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/banner-light.svg" alt="(주)구니스 · Goonies Corp. — 사람과 팀을 위한 실용적인 도구를 만듭니다. We build practical tools for people and teams.">
+</picture>
 
-# (주)구니스 · Goonies Corp.
+2014년 설립 이후 12년간 축적한 제품화·교육·개발·운영 경험을 바탕으로 기업 AX 전환을 설계하고 제품과 교육 브랜드를 운영합니다.<br>Founded in 2014, we draw on 12 years of experience in productization, education, development, and operations to design enterprise AX transformation and operate our product and education brands.
 
-사람과 팀을 위한 실용적인 도구를 만듭니다. | We build practical tools for people and teams, starting with Alfred 3×5.
+## [<img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/icon-ax.svg" alt="" width="30" height="30" valign="middle"> GOONIES K-AX](https://ax.goonies.kr)
 
-[goonies.kr](https://goonies.kr) · [Alfred 3×5](https://alfred3x5.com) · [sales@goonies.kr](mailto:sales@goonies.kr)
+**Enterprise Operational Intelligence**
 
-</div>
+기업의 업무·데이터·운영지식을 하나의 운영구조로 연결해 AI가 운영을 지원할 수 있게 합니다.<br>Connects enterprise work, data, and operational knowledge into one operating structure so AI can support operations.
 
-## 회사 소개
+**Source → Knowledge → Action**  
+AI는 관찰하고 제안하며, 사람은 승인합니다.<br>AI observes and proposes; people approve.
 
-(주)구니스(Goonies Corp.)는 개인과 팀이 일상 업무에서 바로 쓸 수 있는 실용적인 도구를 만듭니다. 첫 번째 제품으로 업무 기록을 정리하고 여러 AI와 함께 활용하는 **Alfred 3×5**를 개발하고 있습니다.
+[ax.goonies.kr](https://ax.goonies.kr) · [AX: contact@goonies.kr](mailto:contact@goonies.kr)
 
-## Alfred 3×5
+## [<img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/icon-education.svg" alt="" width="30" height="30" valign="middle"> 제품·교육 · Products &amp; Education](https://edu.goonies.kr)
 
-> Bring Your Own Memory · 당신의 기억을, 모든 AI에.
+하드웨어와 소프트웨어를 결합한 디지로그 완구·교구로 장벽 없는(Barrier-Free) STEAM 놀이와 배움을 만듭니다.<br>Combines hardware and software into digilog toys and learning tools for Barrier-Free STEAM play and learning.
 
-여러 AI 도구를 오가며 일하다 보면 같은 배경 설명을 매번 다시 입력하게 됩니다. Alfred 3×5는 업무 기록을 한곳에 모아 두고, 어느 AI에서든 같은 맥락으로 이어서 일할 수 있도록 만든 보관함입니다. 문서와 일정, 사건 같은 기록을 과거·현재·미래의 세 시간 관점과 기간·관계·프로젝트·자원·주제의 다섯 축으로 나누는 3×5 분류로 정리해 두면, 기록이 쌓여도 필요한 맥락을 일관된 기준으로 다시 꺼내 쓸 수 있습니다.
+**Smart Palette · Genius Craft · VRTRAX · BrickCoaster**
 
-정리된 보관함은 MCP를 통해 ChatGPT, Claude 같은 AI와 연결되어, AI가 보관함의 내용을 직접 읽고 정리하는 데 쓰입니다. Windows 앱을 사용하면 같은 PC에서 동작하는 AI와 로컬로 연결해 쓰는 것도 가능합니다.
+[edu.goonies.kr](https://edu.goonies.kr)
 
-혼자 쓰는 개인 보관함은 물론 팀이 함께 운영하는 조직 보관함도 지원하며, 구성원 초대와 역할별 권한 설정을 통해 팀 기록을 관리할 수 있습니다. Windows 10·11 앱을 설치해 쓰거나, 별도 설치 없이 웹 앱으로 바로 이용할 수 있습니다.
+## [Alfred 3×5](https://github.com/GooniesCo/Alfred3x5)
 
-[웹사이트](https://alfred3x5.com) · [다운로드](https://alfred3x5.com/download) · [사용 안내](https://alfred3x5.com/guide)
+<a href="https://github.com/GooniesCo/Alfred3x5">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/alfred-card-dark.svg">
+  <img src="https://raw.githubusercontent.com/GooniesCo/.github/main/profile/assets/alfred-card-light.svg" alt="Alfred 3×5" width="500">
+</picture>
+</a>
+
+**당신의 기억을, 모든 AI에. · Bring Your Own Memory**
+
+문서·일정·이벤트 같은 업무 기록을 3×5 그리드에 정리해 AI와 함께 쉽게 찾고 활용할 수 있게 하는 소프트웨어입니다.<br>Software that organizes work records—documents, schedules, and events—on a 3×5 grid so they are easier to find and use with AI.
+
+[GitHub](https://github.com/GooniesCo/Alfred3x5) · [alfred3x5.com](https://alfred3x5.com)
 
 ---
 
-## About Goonies Corp.
-
-Goonies Corp. builds practical tools for individuals and teams to use in their daily work. Our first product is **Alfred 3×5**, built to keep work records in one place and bring that context to any AI you use.
-
-## Alfred 3×5
-
-> Bring Your Own Memory (BYOM)
-
-Switching between AI tools often means repeating the same background information every time. Alfred 3×5 keeps your work records in one place so you can continue working with the same context regardless of which AI you open. Documents, schedules, and events are organized in a 3×5 structure—three time perspectives (past, present, and future) across five axes (periods, relationships, projects, resources, and topics)—so your context stays consistent as records accumulate.
-
-Through MCP, AI tools such as ChatGPT and Claude can read and organize records directly in your archive. If you use the Windows app, you can also connect locally to AI running on the same PC.
-
-Alfred 3×5 supports both personal archives and organization archives for teams, with member invitations and role-based permissions for managing shared access. It is available as a desktop app for Windows 10 and 11, or as a web app that runs without installation.
-
-[Website](https://alfred3x5.com) · [Download](https://alfred3x5.com/download) · [User Guide](https://alfred3x5.com/guide)
-
----
-
-<p align="center">© Goonies Corp.</p>
+<p>
+  <a href="https://goonies.kr"><img alt="Website: goonies.kr" src="https://img.shields.io/badge/Website-goonies.kr-6b629f?style=flat-square"></a>
+  <a href="mailto:sales@goonies.kr"><img alt="Email: sales@goonies.kr" src="https://img.shields.io/badge/Email-sales%40goonies.kr-c33236?style=flat-square"></a>
+  <a href="https://alfred3x5.com"><img alt="Alfred 3×5: alfred3x5.com" src="https://img.shields.io/badge/Alfred%203%C3%975-alfred3x5.com-4d51a1?style=flat-square"></a>
+</p>
